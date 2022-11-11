@@ -9,6 +9,8 @@ The app should allow the gym to create and edit Classes
 The app should allow the gym to book members on specific classes
 The app should show a list of all upcoming classes
 The app should show all members that are booked in for a particular class
+    
+
     * The app should allow the restaurant website to create and edit Customers
 
     * The app should allow the Admin to create and edit Waiter and Tables
