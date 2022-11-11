@@ -5,9 +5,13 @@ This project is about building a similar-looking website to a HIDE restaurant. T
 
 ## Minimum Value Product
 The app should allow the gym to create and edit Members
+
 The app should allow the gym to create and edit Classes
+
 The app should allow the gym to book members on specific classes
+
 The app should show a list of all upcoming classes
+
 The app should show all members that are booked in for a particular class
     
 
@@ -19,7 +23,7 @@ The app should show all members that are booked in for a particular class
 
    * The app should show a list of all tables with assigned waiters and customers at any working time
 
-     * The app should show all customers that are booked tables
+   * The app should show all customers that are booked tables
 
 ###  Inspired By: [[HIDE](https://hide.co.uk/home/above)]
 
@@ -27,7 +31,9 @@ The app should show all members that are booked in for a particular class
 
 ## Possible Extensions:
 Classes could have a maximum capacity, and users can only be added while there is space remaining.
+
 The gym could be able to give its members Premium or Standard membership. Standard members can only be signed up for classes during off-peak hours.
+
 The Gym could mark members and classes as active/deactivated. Deactivated members/classes will not appear when creating bookings.
   
    * Tables have a maximum capacity and number, and customers can only be added while there is space remaining at a particular instance of time.
