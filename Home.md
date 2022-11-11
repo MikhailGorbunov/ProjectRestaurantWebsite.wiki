@@ -3,7 +3,7 @@ This project is about building a similar-looking website to a HIDE restaurant. T
 
 ***
 
-> ## Minimum Value Product
+## Minimum Value Product
 The app should allow the gym to create and edit Members
     * The app should allow the restaurant website to create and edit Customers
 The app should allow the gym to create and edit Classes
