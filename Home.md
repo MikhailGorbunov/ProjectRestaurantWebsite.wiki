@@ -45,5 +45,5 @@ The Gym could mark members and classes as active/deactivated. Deactivated member
    * Not sure yet 
 
 ## Super Extensions:
-git@github.com:MikhailGorbunov/ProjectWebsiteSWLdb.git
+https://github.com/MikhailGorbunov/ProjectWebsiteSWLdb.git
 ![Project1 drawio](https://user-images.githubusercontent.com/68015812/201336789-5674813f-3021-4560-8cbe-8697d9801c32.svg)
