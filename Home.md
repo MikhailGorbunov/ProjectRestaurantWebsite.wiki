@@ -11,15 +11,15 @@ The app should show a list of all upcoming classes
 The app should show all members that are booked in for a particular class
     
 
-    * The app should allow the restaurant website to create and edit Customers
+     * The app should allow the restaurant website to create and edit Customers
 
-    * The app should allow the Admin to create and edit Waiter and Tables
+     * The app should allow the Admin to create and edit Waiter and Tables
 
-    * The app should allow Customers to book themselves a table at a specific time
+     * The app should allow Customers to book themselves a table at a specific time
 
-    * The app should show a list of all tables with assigned waiters and customers at any working time
+     * The app should show a list of all tables with assigned waiters and customers at any working time
 
-    * The app should show all customers that are booked tables
+     * The app should show all customers that are booked tables
 
 ###  Inspired By: [[HIDE](https://hide.co.uk/home/above)]
 
