@@ -1,6 +1,8 @@
 # Restaurant
 This project is about building a similar-looking website to a HIDE restaurant. The website will be connected to python through Flask and to sql database via Psycopg2. The software behind the website will allow customers to book a table to choose what options they are looking for, change a booking, assign waiter to a table   
 
+***
+
 > ## Minimum Value Product
 The app should allow the gym to create and edit Members
     * The app should allow the restaurant website to create and edit Customers
@@ -13,8 +15,9 @@ The app should show a list of all upcoming classes
 The app should show all members that are booked in for a particular class
     * The app should show all customers that are booked tables
 
-###  Inspired By:
-[[HIDE](https://hide.co.uk/home/above)]
+###  Inspired By: [[HIDE](https://hide.co.uk/home/above)]
+
+***
 
 ## Possible Extensions:
 Classes could have a maximum capacity, and users can only be added while there is space remaining.
@@ -25,3 +28,4 @@ The Gym could mark members and classes as active/deactivated. Deactivated member
    * Not sure yet 
 
 ## Super Extensions:
+![Project1 drawio](https://user-images.githubusercontent.com/68015812/201336789-5674813f-3021-4560-8cbe-8697d9801c32.svg)
