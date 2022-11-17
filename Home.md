@@ -15,7 +15,7 @@ The app should allow the gym to create and edit Members
 
 The app should allow the gym to create and edit Classes
 
-   * The app should allow the Admin to create and edit Waiter and Tables
+   * The app should allow the Admin to create and edit Waiter 
 
 The app should allow the gym to book members on specific classes
 
@@ -53,7 +53,7 @@ The Gym could mark members and classes as active/deactivated. Deactivated member
 
 ## Targets:
   * Easy to use 
-  * 
+  * I=
 
 
 ![Project1 drawio (1)](https://user-images.githubusercontent.com/68015812/202365793-800ee818-9449-4eed-91ab-9b53c404c707.svg)
