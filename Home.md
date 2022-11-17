@@ -1,5 +1,4 @@
 
-<img width="662" alt="Screenshot 2022-11-17 at 13 07 24" src="https://user-images.githubusercontent.com/68015812/202456371-953fd333-5b6f-4f09-80b7-9edb728c8ee0.png">
 
 
 # Restaurant
@@ -63,3 +62,6 @@ The Gym could mark members and classes as active/deactivated. Deactivated member
 ![Chart drawio](https://user-images.githubusercontent.com/68015812/202365387-fd1d9d64-12de-40be-8594-694ed87b133f.svg)
 
 ![flowchart drawio](https://user-images.githubusercontent.com/68015812/202371926-f8a73496-83b5-4eaa-bd79-63e6c987247d.svg)
+
+
+<img width="662" alt="Screenshot 2022-11-17 at 13 07 24" src="https://user-images.githubusercontent.com/68015812/202456371-953fd333-5b6f-4f09-80b7-9edb728c8ee0.png">
