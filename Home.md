@@ -1,5 +1,4 @@
 
-<img width="601" alt="Screenshot 2022-11-17 at 13 25 04" src="https://user-images.githubusercontent.com/68015812/202458476-41e64a20-89de-4431-987c-4a63bfd589ce.png">
 
 
 
@@ -55,7 +54,7 @@ The Gym could mark members and classes as active/deactivated. Deactivated member
 
 ## Targets:
   * Easy to use 
-  * I=
+  * Be able to make booking at any moment and place
 
 
 ![Project1 drawio (1)](https://user-images.githubusercontent.com/68015812/202365793-800ee818-9449-4eed-91ab-9b53c404c707.svg)
@@ -66,4 +65,4 @@ The Gym could mark members and classes as active/deactivated. Deactivated member
 ![flowchart drawio](https://user-images.githubusercontent.com/68015812/202371926-f8a73496-83b5-4eaa-bd79-63e6c987247d.svg)
 
 
-<img width="662" alt="Screenshot 2022-11-17 at 13 07 24" src="https://user-images.githubusercontent.com/68015812/202456371-953fd333-5b6f-4f09-80b7-9edb728c8ee0.png">
+<img width="601" alt="Screenshot 2022-11-17 at 13 25 04" src="https://user-images.githubusercontent.com/68015812/202458476-41e64a20-89de-4431-987c-4a63bfd589ce.png">
