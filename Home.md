@@ -67,3 +67,5 @@ The Gym could mark members and classes as active/deactivated. Deactivated member
 
 <img width="652" alt="Screenshot 2022-11-17 at 13 46 09" src="https://user-images.githubusercontent.com/68015812/202462830-14d0a1e2-341e-4eb0-a55e-4903288bdbe1.png">
 
+<img width="590" alt="Screenshot 2022-11-17 at 14 38 07" src="https://user-images.githubusercontent.com/68015812/202475351-721a3ab6-c8da-450d-ad0f-08a7b0e8ced0.png">
+
