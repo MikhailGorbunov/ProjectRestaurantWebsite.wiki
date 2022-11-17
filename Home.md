@@ -1,4 +1,6 @@
 
+<img width="662" alt="Screenshot 2022-11-17 at 13 07 24" src="https://user-images.githubusercontent.com/68015812/202456371-953fd333-5b6f-4f09-80b7-9edb728c8ee0.png">
+
 
 # Restaurant
 This project is about building a similar-looking website to a HIDE restaurant. The website will be connected to python through Flask and to sql database via Psycopg2. The software behind the website will allow customers to book a table to choose what options they are looking for, change a booking, assign waiter to a table   
