@@ -44,9 +44,16 @@ The gym could be able to give its members Premium or Standard membership. Standa
 
 The Gym could mark members and classes as active/deactivated. Deactivated members/classes will not appear when creating bookings.
 
-   * Not sure yet 
+   
 
 ## Super Extensions:
+  
+
+
+## Targets:
+  * Easy to use 
+  * 
+
 
 ![Project1 drawio (1)](https://user-images.githubusercontent.com/68015812/202365793-800ee818-9449-4eed-91ab-9b53c404c707.svg)
 
