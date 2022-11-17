@@ -65,4 +65,5 @@ The Gym could mark members and classes as active/deactivated. Deactivated member
 ![flowchart drawio](https://user-images.githubusercontent.com/68015812/202371926-f8a73496-83b5-4eaa-bd79-63e6c987247d.svg)
 
 
-<img width="601" alt="Screenshot 2022-11-17 at 13 25 04" src="https://user-images.githubusercontent.com/68015812/202458476-41e64a20-89de-4431-987c-4a63bfd589ce.png">
+<img width="652" alt="Screenshot 2022-11-17 at 13 46 09" src="https://user-images.githubusercontent.com/68015812/202462830-14d0a1e2-341e-4eb0-a55e-4903288bdbe1.png">
+
