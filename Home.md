@@ -1,3 +1,5 @@
+
+![flowchart drawio](https://user-images.githubusercontent.com/68015812/202371926-f8a73496-83b5-4eaa-bd79-63e6c987247d.svg)
 # Restaurant
 This project is about building a similar-looking website to a HIDE restaurant. The website will be connected to python through Flask and to sql database via Psycopg2. The software behind the website will allow customers to book a table to choose what options they are looking for, change a booking, assign waiter to a table   
 
