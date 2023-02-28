@@ -1,4 +1,10 @@
-
+Checking if the time slot is already booked: 
+#SET time_selected = INPUT "Time"
+#IF the time_selected < to the time_booked and the time_slected > time_booked plus an hour
+    #ADD the user to the database
+#ELSE 
+   #PRINT "select another time"
+#END
 
 
 
