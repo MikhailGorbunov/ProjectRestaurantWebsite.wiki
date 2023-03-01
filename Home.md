@@ -1,18 +1,3 @@
- Checking if the time slot is already booked: 
-
- #SET time_selected = INPUT "Time"
-
- #IF the time_selected < to the time_booked and the time_slected > time_booked plus an hour
-
-    #ADD the user to the database
-
- #ELSE 
-
-   #PRINT "select another time"
-
- #END
-
-
 
 # Restaurant
 This project is about building a similar-looking website to a HIDE restaurant. The website will be connected to python through Flask and to sql database via Psycopg2. The software behind the website will allow customers to book a table to choose what options they are looking for, change a booking, assign waiter to a table   
